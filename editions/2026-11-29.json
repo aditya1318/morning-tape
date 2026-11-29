@@ -1,0 +1,167 @@
+{
+  "id": "2026-11-29",
+  "issue": 20,
+  "date": "Sunday, 29 November 2026",
+  "edition": "Morning Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,297.49", "change": "+1.60%", "dir": "up"},
+    {"name": "Dow", "value": "50,774.94", "change": "+1.18%", "dir": "up"},
+    {"name": "Nasdaq", "value": "24,129.50", "change": "+2.31%", "dir": "up"},
+    {"name": "Sensex", "value": "83,339.26", "change": "−1.17%", "dir": "down"},
+    {"name": "Nifty 50", "value": "25,607.20", "change": "−1.07%", "dir": "down"},
+    {"name": "Brent", "value": "$95.44", "change": "−1.2%", "dir": "down"},
+    {"name": "Gold (spot)", "value": "$3,653.53", "change": "+2.43%", "dir": "up"},
+    {"name": "USD/INR", "value": "92.98", "change": "+0.60", "dir": "up"}
+  ],
+  "tickerNote": "Friday 27 Nov closes; markets were shut on Saturday. USD/INR is the provisional Friday settlement (rupee weaker by 60 paise). Brent is the January contract settlement",
+  "lead": {
+    "kicker": "Week Ahead · Global",
+    "headline": "OPEC+ Meets Today, Then India's GDP and the Tata Sons Board: A Pivotal Week Begins",
+    "deck": "The oil group gathers on Sunday to set its quotas for 2027, with Brent near $95 after a week of tanker attacks. On Monday India publishes its September-quarter growth figure, and the Tata Sons board meets on listing despite a legal fight with Tata Trusts.",
+    "body": [
+      "The weekend gives markets a breather after a turbulent week, but the calendar is crowded. The 21-member OPEC+ group meets on Sunday, 29 November, with current output levels due to expire on 31 December. Reuters and Bloomberg sources expect it to keep targets unchanged, possibly rolling them over into January or through the first quarter of 2027, and to leave bigger quota decisions for later. Iraq and Kazakhstan have disputed independent assessments of how much oil they can pump.",
+      "Oil goes into the meeting tense. Brent settled at $95.44 a barrel on Friday, down 1.2% on the day but up about 3% for the week, its first weekly gain in November, after attacks on tankers in the Strait of Hormuz and a Houthi drone strike claimed near Saudi Arabia's Ras Tanura refinery. WTI settled at $83.08. For India, which imports most of its crude, high oil prices and a rupee that slid 60 paise to a provisional 92.98 per dollar on Friday are the main pressures on stocks.",
+      "On Monday, 30 November, the statistics ministry releases India's GDP figure for July–September. The finance ministry's nowcast puts growth at 7.35%, against 7.8% in the April–June quarter, while a poll of economists expects about 7.7% and the RBI has projected 7.2%. A strong reading would back the view that domestic demand is holding up despite tariffs and costly oil.",
+      "The same day, the Tata Sons board meets to discuss listing the group's holding company, which Tata Sons says it must decide on to inform the RBI by 12 December. On Friday the Bombay High Court refused a plea by the Tata Trusts, which own 66% of Tata Sons, to stop the meeting or the reappointment of N. Chandrasekaran as executive chairman. The court said any outcome will depend on its final orders, and the next hearing is on 18 January 2027. Later in the week, attention turns to the US Federal Reserve, where futures price a near-certain rate rise at the 8–9 December meeting."
+    ]
+  },
+  "top": [
+    "OPEC+ meets on Sunday to set 2027 quotas, with delegates signalling a rollover as Brent ends the week at $95.44.",
+    "The Bombay High Court let Monday's Tata Sons board meeting on listing go ahead, but said any decision will depend on its final ruling.",
+    "India's September-quarter GDP is due on Monday, with the finance ministry's nowcast at 7.35%.",
+    "First Citizens took over failed Indiana lender United Fidelity Bank, with about $5.9 billion in assets, in an FDIC-arranged deal.",
+    "US Black Friday online spending was on course for a record $13 billion or more, according to Adobe."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "Brent $95.44 (−1.2% Fri, ~+3% week) · WTI $83.08",
+          "headline": "Oil Ends November's First Up Week Before OPEC+ Talks",
+          "body": "Brent rose for the week for the first time in November as tanker attacks near Hormuz added a risk premium, although WTI slipped about 0.9% over the week. The January Brent contract expires on Monday."
+        },
+        {
+          "fig": "Spot gold $3,653.53 (+2.43%) · week ≈+3.25% · Wednesday low $3,426.35",
+          "headline": "Gold Bounces Back From a 15-Month Low",
+          "body": "Bullion rallied on Friday and posted its first weekly gain in three weeks, after earlier falling to its lowest level since late August 2025. A firm dollar, higher Treasury yields and an expected Fed hike in December are still holding it back."
+        },
+        {
+          "fig": "USD/INR 92.98 (provisional) · GDP nowcast 7.35% · poll ≈7.7%",
+          "headline": "Rupee Slides Ahead of Monday's Growth Data",
+          "body": "The rupee lost 60 paise on Friday as crude rose and Indian shares fell. Monday's GDP figure for July–September is the first big domestic data point of the week."
+        },
+        {
+          "fig": "Bitcoin ≈$59,500 Sat · ≈−20% in November · ≈52.6% below its peak",
+          "headline": "Bitcoin Gives Up Its Black Friday Bounce",
+          "body": "Bitcoin climbed to about $62,100 with stocks on Friday, then slipped back below $60,000 as about $228 million of leveraged positions were liquidated. It is heading for its worst month since June."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "GB300 NVL72 rack · ¥96 mn (≈$14 mn) loan",
+          "headline": "Nvidia Blackwell Gear Turns Up in Shanghai Loan Papers",
+          "body": "Bloomberg reported that Chinese loan filings list an Nvidia GB300 rack, which the US bars from export to China, as collateral at a Shanghai data centre linked to Megaspeed founder Alice Huang. The filings do not show how it got there. Megaspeed denies wrongdoing, and Nvidia did not comment."
+        },
+        {
+          "fig": "S&P 500 week +5.6% · Sensex −989 pts Friday",
+          "headline": "Wall Street and Dalal Street Head Into December on Different Paths",
+          "body": "US stocks ended their best week since April 2025 but are still on course for a losing November. Indian shares ended a four-week winning streak on Friday, hit by oil, the rupee and IT selling."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "Assets $5.9 bn · deposits $4.5 bn · loans $3.1 bn · asset discount ≈$2.6 bn",
+          "headline": "First Citizens Picks Up a Failed Indiana Bank",
+          "body": "Regulators closed Evansville-based United Fidelity Bank on Friday, and First Citizens agreed with the FDIC to take on its deposits and most of its loans, with no deposit premium. Its 20 branches in four states and two Bank of St. Croix branches in the US Virgin Islands reopened under First Citizens on Saturday."
+        },
+        {
+          "fig": "Terms undisclosed · ≈220 staff could move",
+          "headline": "Tesla Files to Buy Assets of German Machine Maker EMAG",
+          "body": "A German competition filing, first reported by Reuters, shows Tesla plans to buy assets of EMAG, which makes precision machines including gear and actuator systems used in humanoid robots. Analysts see it as a way to secure parts for Tesla's Optimus robot. Neither company has commented."
+        },
+        {
+          "fig": "≈€5.3 bn",
+          "headline": "EU Clears Deutsche Börse's Allfunds Takeover",
+          "body": "European regulators approved Deutsche Börse's agreed purchase of the fund-distribution platform Allfunds on Friday, Bloomberg reported, removing a key hurdle to the deal."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "Q3 −65% net · YTD +88.5% to September · 13F book $1.58 bn vs $20.24 bn",
+          "headline": "Aschenbrenner's AI Fund Shrugs Off a 65% Quarterly Loss",
+          "body": "Situational Awareness told investors that margin calls during July's AI sell-off caused most of the loss, and that it sold much of its public stock book to Citadel and stopped borrowing from banks. The letter calls the current sell-off the best opportunity in the fund's life, although its figures stop before October's fresh slump."
+        },
+        {
+          "fig": "≈15 staff · 2027 launch",
+          "headline": "QRT Builds a US Options Market-Making Team",
+          "body": "Qube Research & Technologies has put together about 15 people for a planned US options market-making business, Hedgeweek reported. Earlier in the week it said it would fold its $2 billion crypto fund into its flagship."
+        },
+        {
+          "fig": "Gilt repo reform",
+          "headline": "UK Regulators Look at Hedge Fund Leverage in Gilts",
+          "body": "The Bank of England is preparing changes to the gilt repo market to limit risks from leveraged hedge fund trading. ING separately warned that funds now absorb a growing share of UK government bond issuance."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "$9.7 bn by 6:30 p.m. ET (+12.8%) · full-day estimate $13–13.4 bn",
+          "headline": "Americans Keep Clicking 'Buy' on Black Friday",
+          "body": "Adobe said US online spending was heading for a record Black Friday despite inflation and high fuel prices. It expects about $15.1 billion on Cyber Monday and about $47.5 billion over the five days from Thanksgiving."
+        },
+        {
+          "fig": "Board meets 30 Nov · RBI deadline 12 Dec · next hearing 18 Jan 2027",
+          "headline": "Court Lets the Tata Sons Board Meet, With Conditions",
+          "body": "Tata Trusts had sought to void Chandrasekaran's reappointment and to bar the chair from casting a tie-breaking vote. They also claimed ₹65 crore in damages. Tata Sons has filed caveats in the High Court and the Supreme Court."
+        },
+        {
+          "fig": "Valuation up to $15 bn · OFS of $1.2–1.5 bn",
+          "headline": "PhonePe Revives Its IPO Plan",
+          "body": "The Walmart-backed payments firm is expected to file revised draft papers with SEBI in the coming weeks and aims to list in early 2027, reports said. The offer would be a pure sale by existing shareholders, and PhonePe is reported to have reached group-level profitability in the first half of FY27."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "OPEC+ Meeting 29 November 2026: Time and What to Expect — Admiral Markets", "url": "https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview"},
+    {"title": "OPEC+ Weighs January Oil Quota Rollover — Rio Times", "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026"},
+    {"title": "Oil falls on supply glut concerns; eyes on 29 Nov OPEC+ meeting — ICIS", "url": "https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/"},
+    {"title": "Oil Prices Fall Friday as Markets Await OPEC+ Decision — EnergyNow", "url": "https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/"},
+    {"title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday — FinanceFeeds", "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"},
+    {"title": "International gold prices rose more than 2.4% on Friday — Longbridge", "url": "https://longbridge.com/en/news/307064405"},
+    {"title": "Gold pares gains as Fed-hike risks linger — Kitco/Reuters", "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/gold-pares-gains-fed-hike-risks-linger-eyes-first-weekly-rise-three"},
+    {"title": "Rupee vs dollar, Nov 27: settles at 92.98 — Upstox", "url": "https://upstox.com/news/market-news/latest-updates/rupee-vs-dollar-nov-27-local-currency-nosedives-60-paise-to-settle-at-92-98-against-us-dollar/article-204106/"},
+    {"title": "India GDP Growth Q2 FY27: Finance Ministry estimates 7.35% — Zee Business", "url": "https://www.zeebiz.com/economy-infra/news-india-gdp-growth-q2-fy27-finance-ministry-estimates-735-growth-key-highlights-404804"},
+    {"title": "India's Q2 GDP Growth Seen At 7.3% By Finance Ministry — Outlook India", "url": "https://www.outlookindia.com/national/indias-q2-gdp-growth-seen-at-73-by-finance-ministry-ahead-of-rbi-estimate"},
+    {"title": "Q2 GDP growth seen at 7.7%, above RBI's 7.2% estimate — Shoonya", "url": "https://shoonya.com/blog/q2-gdp-growth-july-september/"},
+    {"title": "Crypto Market Today, November 28, 2026 — Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/"},
+    {"title": "Nvidia's Blackwell chips found at China data centre linked to Alice Huang — Business Standard", "url": "https://www.business-standard.com/world-news/nvidia-s-blackwell-chips-found-at-china-data-centre-linked-to-alice-huang-126112701497_1.html"},
+    {"title": "Banned Nvidia Blackwell AI racks surface in China data center — Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"},
+    {"title": "First Citizens Bank enters into whole bank purchase of United Fidelity Bank — Stock Titan", "url": "https://www.stocktitan.net/news/FCNCA/first-citizens-bank-enters-into-whole-bank-purchase-of-united-pe1z61921j2j.html"},
+    {"title": "United Fidelity fails: First Citizens takeover and customer access — Heyday", "url": "https://heyday.news/articles/united-fidelity-bank-failure-first-citizens-customer-access-3f42eb31"},
+    {"title": "Tesla aims to bolster Optimus with newest company acquisition — Teslarati", "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/"},
+    {"title": "Deutsche Boerse's €5.3 billion Allfunds deal gets EU approval — Bloomberg", "url": "https://bloomberg.com/news/articles/2026-11-27/deutsche-boerse-s-5-3-billion-allfunds-deal-gets-eu-approval"},
+    {"title": "Aschenbrenner's Situational Awareness lost 65% in Q3 — Implicator", "url": "https://www.implicator.ai/letter-leopold-aschenbrenner-told-investors-situational/"},
+    {"title": "Aschenbrenner's Situational Awareness lost 65% in Q3, investor letter shows — MLQ", "url": "https://mlq.ai/news/aschenbrenners-situational-awareness-lost-65-in-q3-investor-letter-shows/"},
+    {"title": "Hedgeweek news (QRT options team; BoE gilt repo reforms; ING gilt warning)", "url": "https://hedgeweek.com/news"},
+    {"title": "US Black Friday online sales to cross $13 billion, Adobe says — US News/Reuters", "url": "https://money.usnews.com/investing/news/articles/2026-11-27/us-black-friday-online-sales-to-cross-13-billion-adobe-says"},
+    {"title": "Black Friday Online Sales Hit $9.7B, Adobe Says — Shattered", "url": "https://shattered.io/black-friday-online-sales-9-7-billion-adobe-13-billion-projection-nov-28/"},
+    {"title": "No relief for Tata Trusts as Bombay High Court allows Tata Sons board to meet — The Week", "url": "https://www.theweek.in/news/biz-tech/2026/11/27/bombay-high-court-tata-trusts-plea.html"},
+    {"title": "No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' November 30 board meeting — Bar & Bench", "url": "https://www.barandbench.com/news/no-relief-for-tata-trusts-as-bombay-high-court-refuses-to-halt-tata-sons-november-30-board-meeting"},
+    {"title": "Tata Sons Files Caveats Ahead of Crucial November 30 Meeting — Analytics Insight", "url": "https://www.analyticsinsight.net/news/tata-sons-files-caveats-ahead-of-crucial-november-30-meeting"},
+    {"title": "PhonePe resumes IPO plans, targets early 2027 listing — BestMediaInfo", "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/phonepe-resumes-ipo-plans-targets-early-2027-listing-12842033"},
+    {"title": "PhonePe IPO News — IPO Central", "url": "https://ipocentral.in/phonepe-ipo-news/"}
+  ]
+}
