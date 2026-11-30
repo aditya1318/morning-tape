@@ -1,0 +1,169 @@
+{
+  "id": "2026-11-30",
+  "issue": 21,
+  "date": "Monday, 30 November 2026",
+  "edition": "Week-in-Review Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,297.49", "change": "+1.60%", "dir": "up"},
+    {"name": "Dow", "value": "50,774.94", "change": "+1.18%", "dir": "up"},
+    {"name": "Nasdaq", "value": "24,129.50", "change": "+2.31%", "dir": "up"},
+    {"name": "Sensex", "value": "83,339.26", "change": "−1.17%", "dir": "down"},
+    {"name": "Nifty 50", "value": "25,607.20", "change": "−1.07%", "dir": "down"},
+    {"name": "Brent (Jan)", "value": "$95.44", "change": "−1.2%", "dir": "down"},
+    {"name": "Gold (spot)", "value": "$3,653.53", "change": "+2.43%", "dir": "up"},
+    {"name": "USD/INR", "value": "92.98", "change": "+0.60", "dir": "up"}
+  ],
+  "tickerNote": "Friday 27 Nov closes, the last full sessions before this edition; markets were shut over the weekend. USD/INR is the provisional Friday settlement. On Monday morning in Asia the Nikkei was up about 1.6%, spot gold about $3,689 and the February Brent contract about $90.70",
+  "lead": {
+    "kicker": "Oil · OPEC+",
+    "headline": "OPEC+ Freezes Output Into 2027 and Kicks Its Quota Fight to June",
+    "deck": "Ministers kept existing targets for the first quarter but could not agree on new country baselines after Iraq and Kazakhstan rejected their capacity assessments. Oil barely moved on Monday morning, with Hormuz tensions still in the background.",
+    "body": [
+      "The OPEC+ alliance ended its online ministerial meeting on Sunday without setting production quotas for 2027. Members agreed in principle to keep current output targets unchanged through January–March 2027, but the bigger task of resetting each country's quota around its assessed capacity was pushed back to a ministerial meeting on 6 June 2027, or earlier if markets allow. The group cited uncertainty linked to the conflicts in the Middle East and Ukraine.",
+      "The sticking point was the group's first-ever audit of each member's maximum sustainable capacity, carried out by consultants DeGolyer & MacNaughton. Ministers accepted the audit as a benchmark, but Iraq rejected a preliminary figure of about 4.9 million barrels a day, arguing it can pump 6 million, and Kazakhstan also said its number was too low. Both asked for more technical talks, now due to finish by the end of March. The dispute adds strain to an alliance that has already lost the UAE this year.",
+      "Markets took the news calmly. The expiring January Brent contract had settled at $95.44 on Friday after a week of tanker attacks near the Strait of Hormuz, and on Monday morning in Asia the February contract traded near $90.70, down about 0.2%, while US crude edged up to about $83.25. Iran's Revolutionary Guards said three tankers caught fire after hitting naval mines, and Tehran said there was nothing new in indirect talks with Washington.",
+      "For India, a rollover removes one source of uncertainty in a heavy week. July–September GDP data is due on Monday, with market estimates around 7.6%; the RBI's policy committee meets from 2 to 4 December, where economists expect a 25-basis-point rise in the repo rate to 5.75%; and US payroll figures land on Friday. GIFT Nifty futures pointed to a higher open after Nifty's 1.07% fall on Friday."
+    ]
+  },
+  "top": [
+    "OPEC+ held its output targets steady for the first quarter of 2027 and deferred new country quotas to a 6 June meeting.",
+    "BAT is selling its remaining 6.3% of ITC Hotels in a block deal worth about ₹2,288 crore, at a floor price of ₹175.",
+    "Fairfax won Cabinet approval to buy 60.72% of IDBI Bank for ₹52,878 crore, India's largest foreign bet on a bank.",
+    "S&P put Nvidia's AA credit rating on watch for a possible cut over governance worries, ahead of Jensen Huang's Senate hearing on Thursday.",
+    "Adobe said US Black Friday online spending hit a record $13.1 billion, up 11.1%, with Cyber Monday forecast at $15.1 billion."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "Nikkei ≈+1.6% · KOSPI ≈+2.7% · S&P 500 futures +0.5% (Mon a.m.)",
+          "headline": "Asia Picks Up Where Wall Street Left Off",
+          "body": "Asian shares rose on Monday after US stocks had their best week since April 2025, though the Nikkei was still about 5.9% lower for November. US and European stock futures also pointed higher."
+        },
+        {
+          "fig": "Fed hike odds ≈99% · ECB ≈95% · BoJ ≈70% · US 10-yr ≈4.94%",
+          "headline": "Rate Rises Priced In on Three Continents",
+          "body": "Futures show a near-certain quarter-point Fed rise at next week's meeting and high odds of increases from the ECB and the Bank of Japan this month. Friday's US jobs report, forecast at 90,000 new jobs, is the week's main data test."
+        },
+        {
+          "fig": "Repo 5.50% → 5.75% expected · MPC 2–4 Dec · GDP poll ≈7.6%",
+          "headline": "India Faces GDP Day, Then a Likely RBI Hike",
+          "body": "The September-quarter growth figure is out on Monday, and the central bank's decision follows on Friday. Foreign investors bought a net ₹17,629 crore of Indian shares last week, according to Upstox's tally."
+        },
+        {
+          "fig": "USD/JPY ≈159.6 · EUR/USD ≈$1.094 · France outlook cut to negative",
+          "headline": "Yen Hovers Near 160 as Europe's Politics Shift",
+          "body": "Traders were wary of pushing the dollar through 160 yen for fear of Japanese intervention. Spain's centre-right People's Party won Sunday's election, and S&P moved France's credit outlook to negative on Friday over its budget."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "AA on CreditWatch negative · shares −26% in Nov · +20% last week",
+          "headline": "S&P Puts Nvidia's Credit Rating on Watch",
+          "body": "S&P said it could cut Nvidia by one notch to AA- within about 90 days, citing board independence and key-person risk after Jensen Huang's brief resignation and return; Moody's kept its Aa1 rating stable. Huang faces the Senate Banking Committee on Thursday over chip exports to China."
+        },
+        {
+          "fig": "6.3% stake · ≈₹2,288 crore · floor ₹175 (5.2% discount)",
+          "headline": "BAT Heads for the Exit at ITC Hotels",
+          "body": "British American Tobacco is selling its last stake in ITC Hotels through a Monday block deal run by Jefferies, having said the holding is not strategic. It sold 9% of the hotel company a year ago and still owns more than 22% of ITC Ltd."
+        },
+        {
+          "fig": "Nifty week −0.7% · Nifty IT +4.5% · PSU banks −3.9%",
+          "headline": "IT Shines in a Down Week for Dalal Street",
+          "body": "TCS rose 8.2% for the week and HCLTech 5.9%, while media, PSU bank and metal stocks led the declines. Friday's biggest Nifty losers included Shriram Finance, Bajaj Auto and HCLTech."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "60.72% · ₹52,878 crore (≈$5.5–5.6 bn) · ₹81 a share",
+          "headline": "Fairfax Gets the Nod to Take Control of IDBI Bank",
+          "body": "The Cabinet approved the sale of the government's and LIC's controlling stakes to Prem Watsa's Fairfax, at about 11% below IDBI's previous close; the state and LIC keep roughly 15% and 19%. RBI and CCI approvals are still needed."
+        },
+        {
+          "fig": "≈$6 bn including debt",
+          "headline": "Verizon in Talks to Buy Fibre Provider Fidium",
+          "body": "The Financial Times reported that Verizon is negotiating with Fidium's owners, Searchlight Capital and BCI, to expand its fibre network. No deal has been signed and talks could still fall apart."
+        },
+        {
+          "fig": "≈$4.03 bn cash · €1.7 bn",
+          "headline": "Prudential and Tesco Sell Overseas Units",
+          "body": "France's CNP Assurances agreed to buy Prudential Financial's Brazil and Mexico businesses, and Ahold Delhaize agreed to buy Tesco's Czech and Slovak stores. Both deals are expected to close in 2027."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "7.0% stake · ≈$198 mn",
+          "headline": "ValueAct Builds an Activist Stake in Wix",
+          "body": "A 13D filing shows ValueAct bought about 3 million Wix shares on the open market, plus swaps on almost 1 million more, and plans to engage on strategy, capital allocation and governance."
+        },
+        {
+          "fig": "11.42% · Amendment No. 7",
+          "headline": "Saba Keeps Pressing a BNY Mellon Muni Fund",
+          "body": "Boaz Weinstein's Saba Capital updated its filing on the BNY Mellon Strategic Municipal Bond Fund, part of its long campaign against closed-end funds that trade below the value of their assets."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "Black Friday $13.1 bn (+11.1%) · Cyber Monday forecast $15.1 bn",
+          "headline": "US Shoppers Set an Online Record",
+          "body": "Adobe's final count beat its own $12.9 billion forecast, and Thanksgiving Day itself brought a record $7.1 billion. Adobe expects about $47.5 billion over the five days to Cyber Monday."
+        },
+        {
+          "fig": "8 IPO approvals · pre-IPO exchange under study",
+          "headline": "SEBI Clears Sterlite Electric and Svatantra for Listings",
+          "body": "The regulator approved eight IPOs, including Vedanta's Sterlite Electric, Ananya Birla's Svatantra Microfin and the consumer names Beauty Garage and Noble Hygiene. Chairman Tuhin Kanta Pandey said SEBI is looking at a separate exchange for companies preparing to go public."
+        },
+        {
+          "fig": "$104.4 mn · 10 rounds (20–26 Nov) · Nov ≈$342 mn",
+          "headline": "Startup Funding Picks Up, Led by Finnable",
+          "body": "Lender Finnable raised a $43.8 million Series C and Vegapay $10 million, while online jewellery brand Zavya took a $2.5 million seed round. Shadowfax bought Mumbai parcel firm Borzo's delivery business for about $2.5 million."
+        },
+        {
+          "fig": "Board meets 30 Nov · RBI deadline 12 Dec",
+          "headline": "Tata Sons Board Takes Up the Listing Question Today",
+          "body": "The meeting on the holding company's listing goes ahead after the Bombay High Court declined to stop it, though any outcome depends on the court's final orders. Tata Trusts want a restructuring to avoid a listing, while Shapoorji Pallonji supports one."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas — The Washington Post", "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"},
+    {"title": "OPEC+ defers 2027 quota decision to June — bne IntelliNews", "url": "https://www.intellinews.com/opec-defers-2027-quota-decision-to-june-489342"},
+    {"title": "OPEC+ Defers 2027 Capacity Baselines and Will Hold Q1 Output Steady — Particle", "url": "https://particle.news/story/opec-defers-2027-capacity-baselines-and-will-hold-q1-output-steady"},
+    {"title": "OPEC+ Fails to Set 2027 Targets as Iraq Rejects Capacity Assessment — World Today Journal", "url": "https://world-today-journal.com/opec-fails-to-set-2027-targets-as-iraq-rejects-capacity-assessment-q1-quotas-extended/"},
+    {"title": "Asia shares extend rally, Nvidia remains a risk — Reuters via Investing.com", "url": "https://za.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-4600274"},
+    {"title": "GIFT Nifty futures hint gap-up open on Nov 30 — Upstox", "url": "https://upstox.com/news/market-news/stocks/green-start-for-indian-markets-today-gift-nifty-futures-hint-gap-up-open-on-nov-30-key-things-investors-need-to-track/article-204126/"},
+    {"title": "Week ahead: RBI monetary policy, India GDP, FII activity — Upstox", "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"},
+    {"title": "Rupee vs dollar, Nov 27: settles at 92.98 — Upstox", "url": "https://upstox.com/news/market-news/latest-updates/rupee-vs-dollar-nov-27-local-currency-nosedives-60-paise-to-settle-at-92-98-against-us-dollar/article-204106/"},
+    {"title": "International gold prices rose more than 2.4% on Friday — Longbridge", "url": "https://longbridge.com/en/news/307064405"},
+    {"title": "S&P puts Nvidia's AA on downgrade watch as Moody's holds Aa1 steady — MLQ", "url": "https://mlq.ai/news/sp-puts-nvidias-aa-rating-on-downgrade-watch-over-governance/"},
+    {"title": "S&P puts Nvidia's AA rating on downgrade watch over governance and key man risk — ValueWalk", "url": "https://www.valuewalk.com/sp-nvidia-creditwatch-negative-aa-rating/"},
+    {"title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore — Business Standard", "url": "https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html"},
+    {"title": "ITC Hotels block deal: BAT to sell 6.3% stake — Upstox", "url": "https://upstox.com/news/market-news/stocks/itc-hotels-block-deal-british-american-tobacco-to-sell-6-3-stake-say-reports-key-details/article-204125/"},
+    {"title": "IDBI Bank Stake Sale Gets Cabinet Nod As Fairfax Buys 60.72% Stake — Kotak Neo", "url": "https://www.kotakneo.com/news/stocks/fairfax-idbi-bank-stake-sale-53000-crore-largest-foreign-bank-investment-2026/"},
+    {"title": "Fairfax To Acquire 60.72% Stake In IDBI Bank For ₹52,878 Crore — Free Press Journal", "url": "https://www.freepressjournal.in/business/fairfax-to-acquire-6072-stake-in-idbi-bank-for-52878-crore"},
+    {"title": "November 2026 top M&A deals — ISI Markets", "url": "https://isimarkets.com/insights-2/november-2026-top-ma-deals/"},
+    {"title": "Verizon in Talks to Acquire Fidium in $6 Billion Deal — Benzinga", "url": "https://www.benzinga.com/markets/tech/26/11/63689784/verizon-in-talks-to-acquire-fidium-in-6-billion-deal-as-telecom-giant-targets-50-million-homes-and-businesses-report"},
+    {"title": "US Activist Hedge Fund Institutional SEC 13D 13G — November 23, 2026 — Gunpowder Alerts", "url": "https://www.gunpowderalerts.com/blog/us-activist-hedge-fund-institutional-sec-13d-13g-2026-11-23-1"},
+    {"title": "US Black Friday online sales reach $13.1 billion, up 11.1%, Adobe says — MLQ", "url": "https://mlq.ai/news/black-friday-2026-adobe-tracks-825-billion-online-so-far-up-91/"},
+    {"title": "Black Friday Online Sales Hit $13.1B — The Boston Report", "url": "https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026"},
+    {"title": "SEBI gives IPO nod to 8 companies — NewsBytes", "url": "https://www.newsbytesapp.com/news/business/sebi-clears-ipo-plans-of-8-companies/story"},
+    {"title": "SEBI mulls separate exchange for companies preparing to go public — The Shillong Times", "url": "https://theshillongtimes.com/2026/11/29/sebi-mulls-separate-exchange-for-companies-preparing-to-go-public-chairman-pandey/"},
+    {"title": "Weekly Funding Roundup: Indian Startups Raise USD 104 Mn — Entrepreneur India", "url": "https://india.entrepreneur.com/business-news/weekly-funding-roundup-indian-startups-raise-usd-104-mn-as-funding-jumps-46-85"},
+    {"title": "No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' November 30 board meeting — Bar & Bench", "url": "https://www.barandbench.com/news/no-relief-for-tata-trusts-as-bombay-high-court-refuses-to-halt-tata-sons-november-30-board-meeting"},
+    {"title": "Tata Sons Board May Review RBI Listing Compliance Plan — Free Press Journal", "url": "https://www.freepressjournal.in/business/tata-sons-board-may-review-rbi-listing-compliance-plan-in-nov-26-meeting"}
+  ]
+}
