@@ -1,0 +1,173 @@
+{
+  "id": "2026-12-01",
+  "issue": 22,
+  "date": "Tuesday, 1 December 2026",
+  "edition": "Morning Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,344.73", "change": "+0.65%", "dir": "up"},
+    {"name": "Dow", "value": "50,823.73", "change": "+0.10%", "dir": "up"},
+    {"name": "Nasdaq", "value": "24,479.21", "change": "+1.45%", "dir": "up"},
+    {"name": "Sensex", "value": "85,021.02", "change": "+2.02%", "dir": "up"},
+    {"name": "Nifty 50", "value": "26,150.55", "change": "+2.12%", "dir": "up"},
+    {"name": "Brent (Feb)", "value": "$90.44", "change": "−$0.40", "dir": "down"},
+    {"name": "Gold (spot)", "value": "≈$3,626", "change": "−0.74%", "dir": "down"},
+    {"name": "USD/INR", "value": "92.30", "change": "−0.70", "dir": "down"}
+  ],
+  "tickerNote": "Monday 30 Nov closes. Brent is the February contract's settlement (the expiring January contract settled at $95.66); gold is a late New York spot quote, not a settlement; USD/INR is the Monday close as reported by IANS (PTI's provisional figure was 92.35)",
+  "lead": {
+    "kicker": "India · Economy",
+    "headline": "India Grows 7.9% and Dalal Street Ends Its Best Month in Six Years With a Bang",
+    "deck": "Factories and builders pushed September-quarter growth past every major forecast. Sensex and Nifty jumped more than 2% on the day, and the rupee logged its strongest month since 2018 — just as the RBI's policy committee prepares to meet.",
+    "body": [
+      "India's economy expanded 7.9% in July–September from a year earlier, official data showed on Monday, edging up from 7.8% in the April–June quarter and clearing a Reuters poll median of 7.6% and the RBI's own projection of 7.2%. Manufacturing grew about 12%, construction 9.8% and financial, real-estate and professional services 11.8%, while farm output slowed to 2.1% after weather damage to grain crops and mining shrank. Investment rose 10.4% and exports 15.3%; government spending dipped slightly.",
+      "Markets cheered. The Sensex rose 1,681.76 points, or 2.02%, to 85,021.02 and the Nifty 50 gained 2.12% to 26,150.55, their highest closes in nearly 11 months. Bank Nifty added 2.77%. Both benchmarks gained roughly 12% across November, their biggest monthly rise in more than six years, helped by more than $16 billion of foreign buying of Indian shares during the month.",
+      "The rupee firmed 70 paise to close at 92.30 to the dollar, according to IANS, as foreign inflows and cheaper crude helped. It rose 2.8% in November, its best month since 2018, with the RBI letting the currency strengthen rather than stepping in heavily. Crude prices fell close to 20% over the month.",
+      "The strong data lands days before the Monetary Policy Committee meets from 2 to 4 December, where economists had been expecting a 25-basis-point rate rise. A growth print well above the central bank's projection gives policymakers more room to focus on inflation. US payroll data on Friday is the other big event of the week."
+    ]
+  },
+  "top": [
+    "India's GDP grew 7.9% in July–September, beating forecasts on strong manufacturing and construction.",
+    "Sensex and Nifty each rose more than 2% on Monday to cap their best month in over six years.",
+    "Tata Sons' board backed a listing plan for submission to the RBI on a casting vote, over Noel Tata's dissent.",
+    "Alphabet jumped 7.35% to lead a Nasdaq rebound, while Anthropic climbed more than 15% to its highest since listing.",
+    "Advance agreed to buy expedition-cruise operator Lindblad for $41 a share, valuing it at about $3.2 billion."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "S&P 500 +0.65% Mon · Nov −3.1% · Nasdaq Nov −3.8%",
+          "headline": "Wall Street Ends a Losing Month on a Tech Upswing",
+          "body": "The Nasdaq led Monday's gains as investors returned to AI-linked megacaps, but November still finished in the red for all three main US indices. Traders are bracing for Friday's jobs report and an expected Fed rate rise later this month."
+        },
+        {
+          "fig": "STOXX 600 643.92 (+0.01%) · DAX −0.27% · FTSE 100 −0.03%",
+          "headline": "Europe Closes November Flat to Lower",
+          "body": "The pan-European index ended the month down 0.4% after reaching a record in early November and then sliding on doubts over AI spending. Cooler German inflation data weighed on the euro."
+        },
+        {
+          "fig": "Nikkei +2.18% · KOSPI +4.84% · Hang Seng +0.84% (Mon)",
+          "headline": "AI Stocks Lift Asia, Seoul Surges",
+          "body": "Korean shares jumped on reports that a market stabilisation fund could be doubled to about $15 billion, while Japanese and Hong Kong indices also rose with chip and AI names."
+        },
+        {
+          "fig": "Brent Feb $90.44 · WTI Jan $82.40 · first monthly loss since June",
+          "headline": "Oil Slips as Glut Worries Outweigh OPEC+ Rollover",
+          "body": "Crude posted its first monthly decline since June in thin post-holiday trade. Gold reversed an early gain to trade near $3,626 an ounce late in New York as expectations of further Fed hikes weighed."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "+7.35% to $295.16 · volume over 2x average",
+          "headline": "Alphabet Leads the AI Rebound",
+          "body": "Alphabet had its best day in the rally without company-specific news, rebounding from a 52-week low on 25 November; Elon Musk had posted over the weekend that Google wants more SpaceX computing capacity. Its rise alone accounted for a large share of the S&P 500's gain."
+        },
+        {
+          "fig": "Anthropic >+15% · Bloom Energy +18.7%",
+          "headline": "Anthropic Hits a Post-IPO High; Bloom Rallies on SpaceX Report",
+          "body": "Anthropic touched $100 for the first time since its 19 November debut. Bloom Energy surged after a report that SpaceX plans to use its fuel cells at a Texas supercomputing site, and added another 7.1% after hours."
+        },
+        {
+          "fig": "Rubrik ≈−9% after hours · revenue +31.8%",
+          "headline": "Rubrik Sinks Despite Beating Estimates",
+          "body": "The data-security company topped profit forecasts and grew sales by nearly a third, but its shares fell in extended trading. Nvidia lagged the tech rally as it expanded its export-compliance programme amid chip-smuggling concerns."
+        },
+        {
+          "fig": "APL Apollo +4.54% · Lenskart +2.97% · Meesho +1.76%",
+          "headline": "Broad Buying Lifts Indian Banks and New-Age Names",
+          "body": "Steel-tube maker APL Apollo and eyewear retailer Lenskart were among Monday's notable gainers, while HDFC Bank's 1.49% rise helped drive the banking index higher."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "$41.00 a share · 26% premium · EV ≈$3.2 bn",
+          "headline": "Advance Agrees to Buy Lindblad Expeditions",
+          "body": "The family-held owner of media, technology and live-experience businesses will take the National Geographic expedition-cruise partner private in an all-cash deal due to close in spring 2027. Co-chairmen Sven-Olof Lindblad and Mark Ein, with about 19% of shares, will back the deal and roll over part of their stakes."
+        },
+        {
+          "fig": "Additional 20% · ₹113.65 crore",
+          "headline": "Marico Deepens Its Bet on Cosmix Wellness",
+          "body": "The FMCG maker is buying a further 20% of the nutrition and wellness brand, continuing its push into digital-first consumer labels."
+        },
+        {
+          "fig": "≈€5.3 bn",
+          "headline": "EU Clears Deutsche Börse's Allfunds Takeover",
+          "body": "The European Commission gave unconditional merger clearance on Monday to the exchange operator's purchase of the fund-distribution platform, removing a key hurdle for the pending deal."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "Buying 0.7 std dev above 1-yr avg · week to 26 Nov",
+          "headline": "Hedge Funds Turn Buyers of US Stocks Again",
+          "body": "Goldman Sachs prime-brokerage data showed funds ended a month of selling, mainly via index and ETF products, though they kept shorting ETFs. Globally they were net sellers of equities for a fourth straight week."
+        },
+        {
+          "fig": "Phillips 66 ≈$4.92 bn · ≈30% of $16.1 bn US book",
+          "headline": "Elliott's Refining Bet Dominates Its Portfolio",
+          "body": "Coverage of Elliott's latest quarterly filing shows its Phillips 66 stake grew about 51% in value in the September quarter without new purchases, as the activist keeps pressing the refiner on operations and a midstream separation."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "RBI update due 11 Dec · SP Group holds 18.37%",
+          "headline": "Tata Sons Board Backs a Listing Plan Over Noel Tata's Objection",
+          "body": "The board approved sending a listing roadmap to the RBI on the chair's casting vote, rejected Noel Tata's restructuring alternative, and unanimously agreed to explore ways to give the Shapoorji Pallonji Group liquidity. The decisions remain subject to the Bombay High Court's final ruling."
+        },
+        {
+          "fig": "Forecast $15.2–15.7 bn (+7–10%)",
+          "headline": "Cyber Monday Set for a First $15 Billion Day",
+          "body": "Adobe's updated estimate, reported by Reuters, put US online spending on Cyber Monday above its earlier $15.1 billion forecast, following Black Friday's record $13.1 billion."
+        },
+        {
+          "fig": "Astrobase $75 mn · Ripik.ai $14 mn",
+          "headline": "Peak XV Leads a $75 Million Series A for Astrobase",
+          "body": "Industrial-AI startup Ripik.ai also raised a Gaja Capital-led Series B. Separately, Peak XV partners Mohit Bhatnagar and Rohit Bhagat stepped off Meesho's board, and Groww overtook Zerodha as India's largest F&O broker, according to Entrackr."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "India's economy grows 7.9% in July-September, beating forecasts — MLQ", "url": "https://mlq.ai/news/indias-economy-grows-79-in-july-september-beating-forecasts/"},
+    {"title": "India's GDP grew at 7.9% in July-September quarter — Scroll", "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"},
+    {"title": "India's GDP grows 7.9 pct in Q2 FY2026-27 — Xinhua", "url": "https://english.news.cn/asiapacific/20261130/e4ba19681fea4ddda9a6c118864b3368/c.html"},
+    {"title": "Nifty 50 closes above 26,150 as Sensex gains 1,681 points — Multibagg", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-closes-above-26150-cmx3gfwfy002r2hphg7tp0125"},
+    {"title": "Stock Market Today: Sensex Up 1,682, Nifty Up 543 — Finology Ticker", "url": "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026"},
+    {"title": "CNBC-TV18 on TradingView, 30 Nov 2026", "url": "https://www.tradingview.com/news/cnbctv:767ae13d6094b:0/"},
+    {"title": "Closing Bell, 30 November 2026 — Kotak Neo via WellsTrack", "url": "https://wellstrack.com/news/article/163482/closing-bell-30-november-2026-bulls-power-their-way-back-as-sensex-and-nifty-clo"},
+    {"title": "Rupee jumps 70 paise to 92.30, best monthly gain since 2018 — NationPress", "url": "https://www.nationpress.com/national/rupee-posts-best-month-since-2018"},
+    {"title": "Rupee rebounds 65 paise to close at 92.35 — The Sen Times", "url": "https://thesentimes.com/rupee-rebounds-65-paise-to-close-at-92-35-against-us-dollar/"},
+    {"title": "Week ahead: RBI monetary policy, India GDP, FII activity — Upstox", "url": "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"},
+    {"title": "U.S. Stock Market Today, November 30, 2026 — Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/"},
+    {"title": "U.S. major indices rose on November 30, with the Nasdaq up 1.45% — KuCoin", "url": "https://www.kucoin.com/news/flash/us-major-indices-rise-on-nov-30-nasdaq-up-1-45"},
+    {"title": "US Market Close: All three major indices end November in the red — Longbridge", "url": "https://longbridge.com/en/news/307279578"},
+    {"title": "European Market Close: stocks end lower on last trading day of November — Longbridge", "url": "https://longbridge.com/en/news/307279552"},
+    {"title": "European stocks close mostly lower as German inflation cools — investingLive", "url": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"},
+    {"title": "Asian Stocks Rise on AI Trade as Kospi Surges 4.84% — Time News", "url": "https://time.news/asian-stocks-rise-on-ai-trade-as-kospi-surges-4-84/"},
+    {"title": "Tech Rebound Lifts Nasdaq as Alphabet Jumps 7% — GuruFocus", "url": "https://www.gurufocus.com/news/9230721/tech-rebound-lifts-nasdaq-as-alphabet-googl-jumps-7"},
+    {"title": "Stock Market Today, Nov. 30: Alphabet Jumps 7.35% — Beloud", "url": "https://www.beloud.com/news/150098649"},
+    {"title": "Lindblad Expeditions to be acquired by Advance — SEC 8-K exhibit", "url": "https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm"},
+    {"title": "Lindblad Expeditions to be Acquired by Advance in $3.2 Billion Cash Deal — FinScans", "url": "https://finscans.com/news/2026/11/30/lindblad-expeditions-to-be-acquired-by-advance-in-32"},
+    {"title": "Deutsche Börse receives clearance for €5.3 billion Allfunds acquisition — The TRADE", "url": "https://www.thetradenews.com/deutsche-borse-receives-clearance-for-e5-3-billion-allfunds-acquisition/"},
+    {"title": "Entrackr — latest startup and technology news (30 Nov 2026)", "url": "https://entrackr.com/"},
+    {"title": "Hedge funds return to buying US equities after month-long selloff — Hedgeweek", "url": "https://hedgeweek.com/news/hedge-funds-return-to-buying-us-equities-after-month-long-selloff"},
+    {"title": "Elliott Has 30 Percent of Its $16.1 Billion Portfolio in Phillips 66 — CEOWORLD", "url": "https://ceoworld.biz/2026/11/30/billionaire-paul-singers-elliott-has-30-percent-of-its-16-1-billion-portfolio-in-phillips-66/"},
+    {"title": "Elliott Has 30% of Its $16.1 Billion Stock Portfolio in Phillips 66 — 24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/29/billionaire-paul-singers-elliott-has-30-of-its-16-1-billion-stock-portfolio-in-phillips-66/"},
+    {"title": "Tata Sons board backs listing despite Noel Tata's dissent — ThePrint", "url": "https://theprint.in/economy/tata-sons-board-backs-listing-despite-noel-tatas-dissent-rejects-restructuring-plan/3113574/"},
+    {"title": "Tata Sons Board clears listing plan for RBI approval — Punjab Kesari", "url": "https://english.punjabkesari.com/business/tata-sons-board-clears-listing-plan-for-rbi-approval-despite-noel-tatas-dissent"},
+    {"title": "Cyber Monday online spending heads for a record $15.7 billion, Adobe says — MLQ", "url": "https://mlq.ai/news/cyber-monday-online-spending-heads-for-a-record-157-billion-adobe-says/"},
+    {"title": "Cyber Monday sales reach up to $15.6 billion in US — FashionNetwork", "url": "https://us.fashionnetwork.com/news/Cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets,1889526.html"}
+  ]
+}

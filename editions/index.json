@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "id": "2026-12-01",
+      "issue": 22,
+      "date": "Tuesday, 1 December 2026",
+      "edition": "Morning Edition",
+      "headline": "India Grows 7.9% and Dalal Street Ends Its Best Month in Six Years With a Bang"
+    },
+    {
       "id": "2026-11-30",
       "issue": 21,
       "date": "Monday, 30 November 2026",
