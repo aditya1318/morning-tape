@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "id": "2026-12-02",
+      "issue": 23,
+      "date": "Wednesday, 2 December 2026",
+      "edition": "Morning Edition",
+      "headline": "Warren Buffett, the Investor Who Built Berkshire Into a $1.2 Trillion Giant, Dies at 96"
+    },
+    {
       "id": "2026-12-01",
       "issue": 22,
       "date": "Tuesday, 1 December 2026",

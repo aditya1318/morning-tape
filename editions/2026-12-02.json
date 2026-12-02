@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-02",
+  "issue": 23,
+  "date": "Wednesday, 2 December 2026",
+  "edition": "Morning Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,404.20", "change": "+0.81%", "dir": "up"},
+    {"name": "Dow", "value": "50,935.33", "change": "+0.22%", "dir": "up"},
+    {"name": "Nasdaq", "value": "24,800.05", "change": "+1.31%", "dir": "up"},
+    {"name": "Sensex", "value": "84,483.08", "change": "−0.63%", "dir": "down"},
+    {"name": "Nifty 50", "value": "25,893.25", "change": "−0.98%", "dir": "down"},
+    {"name": "Brent", "value": "$94.79", "change": "+4.81%", "dir": "up"},
+    {"name": "US 10-yr", "value": "≈5.06%", "change": "+13 bp", "dir": "up"},
+    {"name": "USD/INR", "value": "92.42", "change": "+0.02", "dir": "up"}
+  ],
+  "tickerNote": "Tuesday 1 Dec closes. Brent and the 10-year yield are late New York quotes reported by CNBC, not settlements; USD/INR is PTI's final close (provisional 92.40). Gold is left out because reported closing quotes conflicted (roughly $3,605–$3,638)",
+  "lead": {
+    "kicker": "Markets · Obituary",
+    "headline": "Warren Buffett, the Investor Who Built Berkshire Into a $1.2 Trillion Giant, Dies at 96",
+    "deck": "Berkshire Hathaway announced the death of its chairman emeritus after Tuesday's close, 74 days after he handed the chair to his son Howard. Greg Abel, CEO since the start of 2026, called him the greatest investor of all time.",
+    "body": [
+      "Warren Buffett died peacefully on Tuesday at 96, Berkshire Hathaway said in a statement issued just after 6 p.m. New York time. He had stepped back in stages: Greg Abel took over as chief executive at the end of 2025, and in September 2026 Buffett gave up the chair to his son Howard and became chairman emeritus. The company gave no cause of death and said it will honour him at its next annual meeting.",
+      "Over six decades Buffett turned a struggling New England textile mill into a sprawling conglomerate of insurers, railways, utilities and big stock holdings, compounding at close to 20% a year — about twice the S&P 500's pace. Berkshire became the first non-tech US company to pass a $1 trillion market value in 2024 and ended Tuesday worth about $1.2 trillion. Its shares slipped roughly 1% in after-hours trading on the news.",
+      "His personal fortune was estimated at about $160 billion, though he had long pledged to give away 99% of it and had donated more than $60 billion. In July he said he planned to distribute all his Berkshire shares by 2034 to four family-linked foundations, and his Thanksgiving gifts this year totalled $5.5 billion. Berkshire's statement did not say who now votes his stake.",
+      "The news came after a strong day on Wall Street. The S&P 500 rose 0.81% for a third straight gain as AI-linked chipmakers bounced back from a bruising November, while oil jumped nearly 5% on attacks on Middle East shipping and the 10-year Treasury yield climbed back above 5%. Indian stocks gave back part of Monday's rally ahead of Friday's RBI decision."
+    ]
+  },
+  "top": [
+    "Warren Buffett, who built Berkshire Hathaway into a $1.2 trillion conglomerate, died on Tuesday at 96.",
+    "Wall Street extended its rebound as Nvidia, AMD and Cerebras led chip stocks higher; the Nasdaq gained 1.31%.",
+    "Oil jumped nearly 5% on attacks on Middle East shipping, pushing the 10-year Treasury yield back above 5%.",
+    "Sensex fell 538 points and the Nifty nearly 1% on profit-taking, as traders braced for an RBI rate hike on Friday.",
+    "Acast agreed to buy podcast host Libsyn for $103 million; EssilorLuxottica moved to take full control of Mazzucchelli 1849."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "S&P 500 +0.81% · Nasdaq +1.31% · Dow +0.22%",
+          "headline": "Wall Street Strings Together a Third Straight Gain",
+          "body": "Chipmakers and AI names led a rebound from what was described as the worst November for US stocks since 2008. October job openings were little changed at 7.7 million ahead of Friday's payrolls report and the Fed's 8–9 December meeting."
+        },
+        {
+          "fig": "Brent $94.79 (+4.81%) · WTI $86.41 (+4.87%) · 10-yr ≈5.06%",
+          "headline": "Shipping Attacks Send Crude and Yields Higher",
+          "body": "Oil surged on attacks on vessels in the Middle East, and the 10-year Treasury yield rose more than 13 basis points to retake 5% as inflation worries returned. Bitcoin climbed about 4% back above $60,000."
+        },
+        {
+          "fig": "STOXX 600 ≈648.8 (+0.7%) · DAX +0.8% · FTSE MIB tops 50,000",
+          "headline": "Europe Rises as Inflation Cools Less Than Feared",
+          "body": "Banks and commodity stocks led a fourth straight gain. Euro-zone inflation slowed more than expected in November but remains near twice the ECB's target, keeping a rate rise in play for 17 December."
+        },
+        {
+          "fig": "Nikkei 60,355.85 (+0.47%) · KOSPI 5,284.58 (+1.2%) · Hang Seng −0.4%",
+          "headline": "Seoul Extends Its Rally; Hong Kong Tech Slips",
+          "body": "Korean shares pared a 3% intraday jump, while Hong Kong's tech index fell 2.3% after Washington warned that new Chinese rules on foreign firms make the country riskier for business."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "Cerebras +17–19% · Nvidia ≈+3% · AMD ≈+8%",
+          "headline": "Nvidia Deal Sends Cerebras Soaring",
+          "body": "Cerebras jumped after signing a multiyear AI-inference partnership with Nvidia, which itself rose on a Semafor report that President Trump has floated a US government stake in the chipmaker. Palantir, Micron and Broadcom also gained."
+        },
+        {
+          "fig": "Hut 8 +15.2% · American Bitcoin +44.7%",
+          "headline": "Hut 8 Signs a $7.2 Billion AI Data-Centre Lease",
+          "body": "The miner agreed an 18-year lease with an unnamed frontier AI developer, and its majority-owned American Bitcoin soared on a deal worth up to about $460 million for site rights. Bloom Energy added roughly 18% on a report SpaceX will use its fuel cells."
+        },
+        {
+          "fig": "Rubrik −13.6% · Vaxcyte −23.1% · MongoDB −9.6% after hours",
+          "headline": "Guidance and Trial Data Punish Several Names",
+          "body": "Rubrik slid on a soft revenue outlook and Vaxcyte on mixed infant vaccine data. After the bell GitLab rose about 28% on a raised forecast, while Marvell, Okta, MongoDB and Credo fell despite revenue growth."
+        },
+        {
+          "fig": "Tata Motors PV +3.45% · Bajaj Auto −3.0% · Nifty Auto −1.96%",
+          "headline": "Defence Stocks Shine as Autos Drag on Dalal Street",
+          "body": "Bharat Electronics led a 2.1% rise in the defence index, while Bajaj Auto, Power Grid, Sun Pharma and Tech Mahindra were the Nifty's biggest losers. Ola Electric fell out of the top five in November electric two-wheeler sales."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "EV $103 mn · close expected December 2026",
+          "headline": "Acast Agrees to Buy Podcast Host Libsyn",
+          "body": "The Swedish podcast company will acquire its US rival in an all-cash deal on a cash- and debt-free basis, a move it says makes it the largest pure-play podcasting company in America."
+        },
+        {
+          "fig": "Remaining 65.12% · price undisclosed · close in 2027",
+          "headline": "EssilorLuxottica Moves to Own Acetate Maker Mazzucchelli Outright",
+          "body": "The eyewear group, which bought 35% of the Italian materials maker in 2021, agreed to buy the rest from the founding family, subject to regulatory approval."
+        },
+        {
+          "fig": "₹134 crore upfront · 30% of College Vidya · 51% of TeamLease EdTech",
+          "headline": "PhysicsWallah Buys Into Two Online-Education Firms",
+          "body": "The listed edtech will take a stake in College Vidya at a ₹200 crore valuation, with an option to reach 70%, and a majority of TeamLease EdTech, all through secondary share purchases."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "≈£160 mn in a day · Vistry −75%",
+          "headline": "Short Sellers Cash In as UK Housebuilders Collapse",
+          "body": "Vistry plunged after a profit warning and a planned £500 million share sale, and Crest Nicholson fell 18%, handing short sellers an estimated £160 million on Monday, according to an FT report cited by Hedgeweek. Vistry is now the UK's third most-shorted stock."
+        },
+        {
+          "fig": "13F: ≈$90 bn of holdings at 30 Sept",
+          "headline": "Point72 More Than Doubles Its Mastercard Holding",
+          "body": "Steve Cohen's firm made Mastercard one of its largest third-quarter purchases, its latest filing shows, alongside several new positions."
+        },
+        {
+          "fig": "Cayman master-feeder · long/short EM credit",
+          "headline": "InCred Launches an Emerging-Markets Credit Hedge Fund",
+          "body": "The Indian-rooted manager's first EM credit fund, run by former Dymon Asia pod head Tanuj Khosla, will trade Asian-biased performing debt and avoid new distressed bets. Separately, Tokyo-based Ariake Capital has grown to about $1.9 billion."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "Anchor book ₹239.6 crore · IPO ₹800 crore · band ₹105–111",
+          "headline": "FirstCry-Backed Swara Baby Products Lines Up Its IPO",
+          "body": "The maker of Cuddles diapers and Shields sanitary products drew SBI Multicap as its largest anchor investor, at a valuation of about ₹3,211 crore at the top of the range. FabHotels parent Travelstack opens its own IPO on 4 December at ₹166–175 a share."
+        },
+        {
+          "fig": "$857 mn across 73 deals · +26% m/m",
+          "headline": "Indian Startup Funding Rebounds in November",
+          "body": "Entrackr's tally showed AI startups raising the most, while consumer brands GIVA ($100 million), Style Union ($52 million) and Boba Bhai ($18 million) were among the month's bigger rounds. D2C brand QUA raised a ₹7 crore seed round on about ₹20 crore of annual revenue."
+        },
+        {
+          "fig": "$27 mn seed · incl. ≈$21 mn IndiaAI support",
+          "headline": "Soket AI Raises a Government-Backed Seed Round",
+          "body": "The foundational-model startup's round included Bajaj Finance among private backers. Home-loan distributor Ambak raised $15 million led by Z47 and Quona Capital, and Rapido was barred from operating in Gujarat for 60 days."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Warren Buffett, the billionaire sage of investing, dies at age 96 — CNBC", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"},
+    {"title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett — Business Wire", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"},
+    {"title": "Warren Buffett Passes Just 74 Days After Stepping Down — Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-passes-just-74-002244443.html"},
+    {"title": "Stock Market Today, December 1, 2026 — StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"},
+    {"title": "Stock market news for Dec. 1, 2026 — CNBC", "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"},
+    {"title": "Stock Market Today, Dec. 1 — The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"},
+    {"title": "Sensex sheds 538 pts, Nifty ends at 25,893 — HDFC Sky", "url": "https://hdfcsky.com/news/sensex-sheds-538-pts-nifty-ends-at-25893-on-profit-booking-weak-it-stocks-rbi-policy-in-focus"},
+    {"title": "Rupee slips 2 paise against US dollar — ThePrint (PTI)", "url": "https://theprint.in/economy/rupee-slips-2-paise-against-us-dollar-3/3114658"},
+    {"title": "Rupee settles unchanged at 92.40 — Deccan Herald", "url": "https://www.deccanherald.com/business/markets/rupee-settles-unchanged-at-9240-against-us-dollar-4237688"},
+    {"title": "European stocks close 0.8% higher as Italy's FTSE MIB tops 50,000 — MLQ", "url": "https://mlq.ai/news/european-stocks-close-08-higher-as-italys-ftse-mib-tops-50000/"},
+    {"title": "Banks, commodity shares lift Europe's STOXX 600 — Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html"},
+    {"title": "Kospi pares a 3% jump to close up 1.2% — MLQ", "url": "https://mlq.ai/news/kospi-pares-a-3-jump-to-close-up-12-as-the-nikkei-gains-and-hong-kong-slips"},
+    {"title": "Stocks climb as post-Nvidia tech rebound holds — Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html"},
+    {"title": "Gold rises 0.50% to US$3,638 — Rio Times", "url": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-1-2026/"},
+    {"title": "Libsyn Announces Agreement to Be Acquired by Acast — Yahoo Finance", "url": "https://finance.yahoo.com/media-advertising/articles/libsyn-announces-agreement-acquired-acast-175000948.html"},
+    {"title": "EssilorLuxottica agrees to acquire the remaining 65.12% of Mazzucchelli 1849 — Matrix News", "url": "https://web.matrixnews.in/news/vsw6eyzxshiqq/essilorluxottica-agrees-to-acquire-the-remaining-65-12-percent-of-mazzucchelli"},
+    {"title": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr — Entrackr", "url": "https://entrackr.com/news/physicswallah-to-acquire-college-vidya-teamlease-edtech-for-rs-134-cr-12857682"},
+    {"title": "Short sellers make £160m as UK housebuilder stocks tumble — Hedgeweek", "url": "https://hedgeweek.com/news/short-sellers-make-160m-as-uk-housebuilder-stocks-tumble"},
+    {"title": "Point72 more than doubles Mastercard stake in Q3 — Hedgeweek", "url": "https://hedgeweek.com/news/point72-more-than-doubles-mastercard-stake-in-q3"},
+    {"title": "InCred launches emerging markets long/short credit hedge fund — Hedgeweek", "url": "https://hedgeweek.com/news/incred-launches-emerging-markets-long-short-credit-hedge-fund"},
+    {"title": "Ariake Capital grows to $1.9bn on Japanese regional bank bets — Hedgeweek", "url": "https://hedgeweek.com/news/ariake-capital-grows-to-1-9bn-on-japanese-regional-bank-bets"},
+    {"title": "Swara Baby Products raises Rs 239.6 Cr from anchor investors — Entrackr", "url": "https://entrackr.com/news/firstcry-backed-swara-baby-products-raises-rs-2396-cr-from-anchor-investors-ahead-of-ipo-12857741"},
+    {"title": "FabHotels parent Travelstack to open IPO on December 4 — Entrackr", "url": "https://entrackr.com/news/fabhotels-parent-travelstack-to-open-ipo-on-december-4-sets-price-band-at-rs-166-175-12856205"},
+    {"title": "Indian startup funding rebounds 26% to $857 Mn in November — Entrackr", "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"},
+    {"title": "QUA raises Rs 7 Cr in seed round — Entrackr", "url": "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291"},
+    {"title": "Soket AI raises $27 Mn seed round — Entrackr", "url": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"},
+    {"title": "Ambak raises $15 Mn led by Z47 and Quona Capital — Entrackr", "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227"},
+    {"title": "Rapido barred from operating in Gujarat for 60 days — Entrackr", "url": "https://entrackr.com/news/rapido-barred-from-operating-in-gujarat-for-60-days-12857053"},
+    {"title": "Ola Electric drops out of top five in November EV sales — Entrackr", "url": "https://entrackr.com/news/ola-electric-drops-out-of-top-five-in-november-ev-sales-12855187"}
+  ]
+}
