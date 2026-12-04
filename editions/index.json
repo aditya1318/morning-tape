@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "id": "2026-12-04",
+      "issue": 25,
+      "date": "Friday, 4 December 2026",
+      "edition": "Morning Edition",
+      "headline": "Bitcoin Plunges 12% to a Two-Year Low After US Spy Agencies Warn AI Could Threaten Encryption"
+    },
+    {
       "id": "2026-12-03",
       "issue": 24,
       "date": "Thursday, 3 December 2026",

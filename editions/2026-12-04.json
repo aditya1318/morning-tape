@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-04",
+  "issue": 25,
+  "date": "Friday, 4 December 2026",
+  "edition": "Morning Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,405.98", "change": "+0.06%", "dir": "up"},
+    {"name": "Dow", "value": "51,156.87", "change": "−0.20%", "dir": "down"},
+    {"name": "Nasdaq", "value": "24,773.02", "change": "+0.34%", "dir": "up"},
+    {"name": "Sensex", "value": "83,367.37", "change": "−0.31%", "dir": "down"},
+    {"name": "Nifty 50", "value": "25,648.50", "change": "−0.08%", "dir": "down"},
+    {"name": "Brent", "value": "$92.94", "change": "−2.5%", "dir": "down"},
+    {"name": "US 10-yr", "value": "≈5.07%", "change": "+1 bp", "dir": "up"},
+    {"name": "USD/INR", "value": "92.97", "change": "+0.02", "dir": "up"}
+  ],
+  "tickerNote": "Thursday 3 Dec closes. Brent is the February-contract settlement; the 10-year yield is a late New York quote; USD/INR is PTI's provisional close. Bitcoin and gold are left out of the ticker because no verified closing figure was found",
+  "lead": {
+    "kicker": "Crypto · Cybersecurity",
+    "headline": "Bitcoin Plunges 12% to a Two-Year Low After US Spy Agencies Warn AI Could Threaten Encryption",
+    "deck": "A joint statement from the NSA, CISA and the White House cyber office sent crypto prices and crypto-linked shares tumbling, while cybersecurity and quantum-computing stocks staged one of their strongest days of the year.",
+    "body": [
+      "Bitcoin fell about 12% on Thursday to around $52,100, according to Coin Metrics data cited by CNBC, after touching roughly $50,900, its lowest level since August 2024. Ether, XRP and Solana also slid sharply, and forced liquidations of leveraged bets topped $2 billion over 24 hours, according to Coinglass.",
+      "The trigger was a joint statement from the National Security Agency, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director. It said frontier AI models can now crack some previously unsolved mathematical problems, with real implications for cryptographic systems, and urged faster upgrades to stronger encryption. The agencies stressed there is no immediate or widespread threat to current cryptography, and no public evidence shows Bitcoin's encryption has been broken. Anthropic, Apple and Google publicly backed the call to upgrade.",
+      "Stocks tied to crypto took the brunt: Strategy fell about 15.5%, Coinbase nearly 10% and Circle about 9.5%. Money rushed the other way into security names. CrowdStrike, Palo Alto Networks, Zscaler and Cloudflare each gained between 13% and 14%, SailPoint about 18%, and quantum-computing stocks such as IonQ and Quantinuum jumped more than 20%.",
+      "The broader market barely moved: the S&P 500 edged up 0.06% and the Nasdaq 0.34%, while the Dow slipped 0.2% to end a seven-day winning run. For founders who accept crypto payments or hold digital assets on the balance sheet, the episode is a reminder that security fears, not just interest rates, can move these assets sharply in a single session."
+    ]
+  },
+  "top": [
+    "Bitcoin fell about 12% to a two-year low after US security agencies warned that AI advances could weaken some encryption.",
+    "The RBI announces its rate decision this morning after the Sensex fell for a third day to 83,367 and the rupee closed at 92.97.",
+    "Apollo and CPP Investments agreed to take Canada's Capital Power private for about C$14 billion, or C$21 billion including debt.",
+    "Hershey will buy protein-bar maker BUILT for $2.8 billion in cash, plus up to $400 million in milestone payments.",
+    "US jobless claims fell to 181,000, the lowest since 1969, keeping a Fed rate increase next week firmly in view."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "Dow −100.45 pts · S&P 500 +4.72 pts · Nasdaq +84 pts · SOX +3.9%",
+          "headline": "Wall Street Ends Mixed as Chips Rally and the Dow's Streak Snaps",
+          "body": "Chipmakers lifted the Nasdaq while energy was the weakest sector of the S&P 500. Initial jobless claims dropped to 181,000, the lowest since 1969, and October factory orders rose 1%, before Friday's November payrolls report and the Fed's 8–9 December meeting."
+        },
+        {
+          "fig": "Sensex 83,367.37 (−263.32) · Nifty 25,648.50 (−21.50)",
+          "headline": "Dalal Street Slips for a Third Day as the RBI Prepares Its Verdict",
+          "body": "Banks, IT, realty and cement stocks weighed on the indices after early gains faded, with economists warning a rate increase is possible because inflation has risen above the RBI's 6% upper limit. Governor Sanjay Malhotra announces the decision this morning."
+        },
+        {
+          "fig": "Brent $92.94 (−2.5%) · WTI $84.36 (−3%) · USD/INR 92.97",
+          "headline": "Oil Retreats on Record US Output as the Rupee Holds Near 93",
+          "body": "Crude fell as US commercial stockpiles rose for a fourth straight week and US production hit a record, even though fighting around the Strait of Hormuz has not eased. The rupee slipped 2 paise, with dealers citing dollar demand from oil companies."
+        },
+        {
+          "fig": "Nikkei 61,609.90 (+1.61%) · STOXX 600 656.67 (slightly higher)",
+          "headline": "Tokyo Extends Its Winning Run as Europe Drifts",
+          "body": "Japan's benchmark rose for a sixth straight day on gains in AI and chip shares. European stocks ended a choppy session slightly higher for a sixth day, led by defence names, as investors waited for US jobs data."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "Nvidia −0.76% to $150.57",
+          "headline": "Nvidia Ends Lower After Huang Faces the Senate",
+          "body": "Senators from both parties pressed Jensen Huang on whether Nvidia chips were being diverted to China. He said diversion was possible but denied knowingly selling restricted chips to buyers who might pass them on."
+        },
+        {
+          "fig": "C3 AI −34.5% · Victoria's Secret −28.3% · Hormel −11.6%",
+          "headline": "Guidance Disappoints Across Software, Retail and Food",
+          "body": "C3 AI plunged after pulling its full-year outlook, and Victoria's Secret fell sharply despite an 11% rise in quarterly sales and a higher forecast, saying it will wind down its Adore Me brand. Hormel's 2027 profit outlook fell well short of estimates."
+        },
+        {
+          "fig": "Netskope +30.8% · Biogen +18.7% · SentinelOne ≈+14% after hours · UiPath ≈−12% after hours",
+          "headline": "Earnings Beats Lift Netskope as Biogen Jumps on Lupus Data",
+          "body": "Netskope rallied after revenue grew 27% and beat its own guidance, while Biogen rose after a late-stage lupus trial met its main goal even though two other studies missed. After the bell, SentinelOne and PagerDuty rose on raised outlooks while UiPath and Guidewire fell."
+        },
+        {
+          "fig": "Swiggy ≈−7% · Tata Power intraday +1.2%",
+          "headline": "Swiggy Nears a 52-Week Low After Accel Trims Its Stake",
+          "body": "Swiggy fell about 7% after a filing showed Accel sold about 70 lakh shares on the open market, cutting its combined holding to 2.23%. Tata Power rose intraday after winning a 330 MW storage award from SJVN."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "C$85 a share · C$14 bn equity · ≈C$21 bn including debt · 23% premium",
+          "headline": "Apollo and CPP Investments Agree to Take Capital Power Private",
+          "body": "The Canadian power producer, which runs about 12 gigawatts across 34 plants, is being bought for its potential to supply AI data centres; CPP Investments will hold about 35%. The deal needs a shareholder vote expected in February and is set to close in the second half of 2027."
+        },
+        {
+          "fig": "$2.8 bn base value · up to $400 mn in milestones",
+          "headline": "Hershey Bets on Protein Bars With $2.8 Billion BUILT Deal",
+          "body": "Hershey expects the Utah-based brand to post about $500 million in 2026 sales, up roughly 17%, and will pay with cash and short-term borrowing. Hershey shares fell about 2%, and the deal is expected to close in the first quarter of 2027."
+        },
+        {
+          "fig": "$2.05 bn in cash · $750 mn CD&R investment",
+          "headline": "Core & Main Agrees to Buy Harrington Process Solutions From Bain",
+          "body": "The water-infrastructure distributor will fund the purchase of the industrial fluid-handling supplier with about $1.25 billion of debt and an equity investment from CD&R, aiming to close in the first quarter of 2027."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "Point72 +2.4% · Millennium +0.9% · Citadel Wellington +0.1% in Nov",
+          "headline": "Big Multi-Strategy Funds Stay Positive Through November's Selloff",
+          "body": "Point72 is up 11.2% for the year and Citadel's Tactical Trading fund 29.9%, while Balyasny gained 1.5% in November but remains slightly down for 2026, Hedgeweek reported."
+        },
+        {
+          "fig": "D1 +6.4% in Nov · +26.3% YTD",
+          "headline": "Sundheim's D1 Shrugs Off the AI Slump and Plans to Return Capital",
+          "body": "The stockpicking fund gained in November as rivals struggled, and its venture book is up about 50% this year after the market debuts of SpaceX and Anthropic, Reuters reported. D1 is closed to new money and plans to hand back capital early next year."
+        },
+        {
+          "fig": "Target ≈$200 mn",
+          "headline": "Israeli VC Firm Glilot Capital Launches an AI Hedge Fund",
+          "body": "Glilot Capital has started Glilot AI, a hedge fund aiming to raise about $200 million, according to Hedgeweek."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "Fresh issue ₹750 cr (cut 40%) · KKR selling up to 4 cr shares",
+          "headline": "InCred Holdings Sets Its IPO for 9 December After Shrinking the Issue",
+          "body": "The lender's offer runs from 9 to 11 December, with anchor bids on 8 December, after it cut the fresh issue from ₹1,250 crore. The price band has not yet been announced."
+        },
+        {
+          "fig": "Adore Me bought for ≈$400 mn",
+          "headline": "Victoria's Secret to Wind Down Its Adore Me D2C Brand",
+          "body": "The lingerie retailer said it will wind down the direct-to-consumer brand it acquired, after earlier ending its subscription model and booking impairments on related assets. It is a sharp example of how hard it can be to fold a D2C label into a large retailer."
+        },
+        {
+          "fig": "25 mg daily pill · US launch next month",
+          "headline": "FDA Approves a Once-Daily Ozempic Pill",
+          "body": "Novo Nordisk shares rose about 1.5% after US regulators cleared the oral version of its diabetes drug, which the company plans to put on shelves next month."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Bitcoin drops 12% as quantum security worries grow — CNBC", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"},
+    {"title": "Bitcoin plunges over 12% to below $52,000 — Anadolu Agency", "url": "https://aa.com.tr/en/economy/bitcoin-plunges-over-12-to-below-52-000-after-tech-giants-back-quantum-resistant-encryption/4146534"},
+    {"title": "Stock Market Today, December 3, 2026 — StockTitan", "url": "https://stocktitan.net/articles/stock-market-today-live-december-3-2026"},
+    {"title": "Stocks making the biggest moves Thursday — CNBC", "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"},
+    {"title": "Wall Street ends mixed as Nvidia CEO testifies before Senate — Archyde", "url": "https://www.archyde.com/wall-street-ends-mixed-as-nvidia-ceo-testifies-before-senate/"},
+    {"title": "US stocks shuffle to mixed close as Huang testifies — Rallies", "url": "https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c"},
+    {"title": "BT Closing Bell: Sensex, Nifty fall for third straight session — Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-fall-for-third-straight-session-rbi-policy-in-focus-571033-2026-12-03"},
+    {"title": "Rupee falls 2 paise to close at 92.97 against US dollar — ThePrint/PTI", "url": "https://theprint.in/economy/rupee-falls-2-paise-to-close-at-92-97-against-us-dollar/3117019/"},
+    {"title": "Oil Falls as Traders Take Profits — Rigzone", "url": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"},
+    {"title": "Brent falls 2.5% on Dec 3 as US oil output hits a record — The Nation Thailand", "url": "https://www.nationthailand.com/news/world/40074244"},
+    {"title": "Nikkei 225 jumps 1.61% to 61,609.90 — BBN Times", "url": "https://bbntimes.com/global-economy/nikkei-225-jumps-1-61-to-61-609-90-for-a-sixth-straight-gain-as-ai-and-chip-stocks-surge"},
+    {"title": "European stocks finish choppy trading day slightly higher — Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-finish-choppy-trading-220329146.html"},
+    {"title": "U.S. Treasury prices surge then retreat on eve of non-farm report — Longbridge", "url": "https://longbridge.com/en/news/307657746"},
+    {"title": "Capital Power announces agreement to be acquired by Apollo Funds and CPP Investments — Capital Power", "url": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/"},
+    {"title": "CPP Investments and Apollo Funds sign deal to buy Capital Power — BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/cpp-investments-and-apollo-funds-sign-deal-to-buy-capital-power/"},
+    {"title": "Hershey agrees to acquire BUILT Brands for $2.8 billion — TechBuzz News", "url": "https://www.techbuzznews.com/hershey-built-brands-acquisition-utah/"},
+    {"title": "Core & Main agrees $2.05 billion purchase of Harrington Process Solutions — PiQ", "url": "https://piqmarkets.com/story/core-main-agrees-2-05-billion-purchase-of-harrington-process-solutions"},
+    {"title": "Point72, Millennium and Citadel post gains amid November market selloff — Hedgeweek", "url": "https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff"},
+    {"title": "Dan Sundheim's hedge fund D1 defies AI selloff — Reuters via Investing.com", "url": "https://www.investing.com/news/economy-news/dan-sundheims-hedge-fund-d1-defies-aiselloff-up-263-on-the-year-5062700"},
+    {"title": "Hedgeweek news (Glilot AI launch)", "url": "https://hedgeweek.com/news"},
+    {"title": "InCred IPO: fresh issue cut to ₹750 crore — The Terminal", "url": "https://theterminal.space/startups/incred-ipo-fresh-issue-cut-750-crore-kkr-4-crore-shares"},
+    {"title": "Accel sells 70 lakh Swiggy shares, cuts stake to 2.23% — Kotak Neo", "url": "https://www.kotakneo.com/news/stocks/accel-sells-70-lakh-swiggy-shares-in-open-market-reduces-stake-as-stock-trades-below-ipo-price/"}
+  ]
+}
