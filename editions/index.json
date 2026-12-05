@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "id": "2026-12-05",
+      "issue": 26,
+      "date": "Saturday, 5 December 2026",
+      "edition": "Morning Edition",
+      "headline": "AI Stocks Crack as Nvidia Delays Its Filing, OpenAI Reportedly Misses Targets and US Payrolls Shrink"
+    },
+    {
       "id": "2026-12-04",
       "issue": 25,
       "date": "Friday, 4 December 2026",

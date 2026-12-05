@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-05",
+  "issue": 26,
+  "date": "Saturday, 5 December 2026",
+  "edition": "Morning Edition",
+  "ticker": [
+    {"name": "S&P 500", "value": "7,297.07", "change": "−1.47%", "dir": "down"},
+    {"name": "Dow", "value": "50,760.79", "change": "−0.77%", "dir": "down"},
+    {"name": "Nasdaq", "value": "24,186.78", "change": "−2.37%", "dir": "down"},
+    {"name": "Sensex", "value": "83,796.94", "change": "+0.52%", "dir": "up"},
+    {"name": "Nifty 50", "value": "25,698.90", "change": "+0.20%", "dir": "up"},
+    {"name": "Brent", "value": "$91.63", "change": "−1.41%", "dir": "down"},
+    {"name": "USD/INR", "value": "93.00", "change": "+0.03", "dir": "up"},
+    {"name": "RBI repo", "value": "6.00%", "change": "+50 bp", "dir": "up"}
+  ],
+  "tickerNote": "Friday 4 Dec closes. Brent is the front-month settlement; USD/INR is PTI's provisional close. Gold and the US 10-year yield are left out because no verified closing figure was found",
+  "lead": {
+    "kicker": "Wall Street · Artificial Intelligence",
+    "headline": "AI Stocks Crack as Nvidia Delays Its Filing, OpenAI Reportedly Misses Targets and US Payrolls Shrink",
+    "deck": "Three blows landed in one session: a surprise drop in November jobs, a report that OpenAI's sales are running well below plan, and Nvidia's admission of control weaknesses. The Nasdaq lost 2.4% and chip stocks fell more than 6%.",
+    "body": [
+      "The Nasdaq Composite fell 2.37% on Friday to 24,186.78 and the S&P 500 lost 1.47% to 7,297.07, wiping out the week's gains in a single day. The Dow held up better, slipping 0.77% to 50,760.79 as money rotated into consumer staples and healthcare. The Philadelphia Semiconductor Index dropped about 6.4%.",
+      "The selling started with a Wall Street Journal report that OpenAI's annualised revenue was about $50 billion at the end of November, roughly 20% below its internal target for the quarter and little changed from two months earlier. That raised doubts about how fast AI spending turns into sales. Arm fell about 9%, CoreWeave about 8%, AMD about 5% and Oracle more than 9%, to its lowest level since 2023.",
+      "Nvidia closed down 7.81% at $138.81, erasing roughly $270 billion in market value. After the bell it confirmed it would miss the deadline for its quarterly report, citing material weaknesses in internal controls found during a board investigation into relationships involving CEO Jensen Huang and a former executive, including whether export rules were broken. It said investors should no longer rely on its earlier conclusions on those controls, and the shares slipped further after hours.",
+      "The macro backdrop did not help. US payrolls unexpectedly fell by 6,000 in November against forecasts of an 86,000 gain, even as the jobless rate dipped to 4% because the labour force shrank. The Fed is still widely expected to raise rates next week. For founders, a cooling US job market alongside higher borrowing costs is a reason to watch both overseas demand and funding conditions closely."
+    ]
+  },
+  "top": [
+    "Nvidia fell 7.8% and said it will file its quarterly report late after finding material weaknesses in internal controls.",
+    "The RBI raised the repo rate by 50 basis points to 6%, double what most economists expected, yet the Sensex rose 430 points.",
+    "US employers cut 6,000 jobs in November, the first monthly decline in four months, against forecasts of a gain.",
+    "Safran agreed to buy 70.1% of Greek night-vision maker Theon, valuing the company at about €3.65 billion.",
+    "InCred Holdings set its IPO price band at ₹123–130 for a ₹1,494 crore issue that opens on 9 December."
+  ],
+  "sections": [
+    {
+      "title": "World Markets",
+      "items": [
+        {
+          "fig": "Repo 6.00% (+50 bp) · vote 5–1 · FY27 GDP forecast 7.5% · FY27 CPI 5.3%",
+          "headline": "RBI Goes Bigger Than Expected With a Half-Point Rate Rise",
+          "body": "Governor Sanjay Malhotra's committee raised the repo rate by 50 basis points and kept its stance of calibrated tightening, with one member preferring a 25-point move. The RBI also lifted its growth forecast and proposed letting NRIs and OCIs buy all corporate debt securities without investment limits."
+        },
+        {
+          "fig": "Sensex 83,796.94 (+429.57) · Nifty 25,698.90 (+50.40) · India 10-yr 7.346%",
+          "headline": "Dalal Street Snaps a Three-Day Slide as Banks and IT Rally",
+          "body": "Stocks dipped after the decision, then recovered as investors bet a big hike now could mean fewer later; PSU banks and IT each rose nearly 2%. Autos and lenders such as Bajaj Finance fell on higher borrowing costs, and foreign investors sold a net ₹1,096 crore."
+        },
+        {
+          "fig": "Payrolls −6,000 · unemployment 4.0% · wages +0.2% m/m, +3% y/y",
+          "headline": "US Jobs Unexpectedly Shrink, Complicating Next Week's Fed Call",
+          "body": "October's gain was revised down to 144,000 and the three-month average is now about 47,000, while long-term unemployment rose. Markets still lean towards a quarter-point Fed increase at the 8–9 December meeting, as inflation remains high."
+        },
+        {
+          "fig": "Brent $91.63 (−1.41%) · WTI $83.15 · USD/INR 93.00",
+          "headline": "Oil Slips for a Second Day and the Rupee Touches 93",
+          "body": "Crude fell on rising US inventories and expectations of a supply surplus in 2027, and the weak US jobs data added to demand worries. The rupee weakened 3 paise to 93.00 as oil companies bought dollars, despite the RBI's larger rate rise."
+        }
+      ]
+    },
+    {
+      "title": "Stocks in the News",
+      "items": [
+        {
+          "fig": "Nvidia −7.81% · Oracle −9.4% · Arm ≈−9% · Microsoft −3.7%",
+          "headline": "AI Infrastructure Names Lead the Rout",
+          "body": "Chipmakers and cloud-capacity providers such as CoreWeave and Nebius took the heaviest losses after the OpenAI revenue report. Oracle's credit default swaps hit a record high, signalling growing worry over its debt-funded data-centre buildout."
+        },
+        {
+          "fig": "Freedom Holding −25.4%",
+          "headline": "SEC Charges Freedom Holding and Its CEO With Fraud",
+          "body": "The Kazakhstan-focused broker's shares sank after the regulator filed fraud charges against the company and chief executive Timur Turlov. The company said the allegations lack merit."
+        },
+        {
+          "fig": "SentinelOne +20% · Docusign +15% · Ulta +6% · UiPath −8.5%",
+          "headline": "Earnings Beats Lift Software and Beauty Names",
+          "body": "SentinelOne rose after a 22% revenue jump, a higher outlook and a $300 million buyback, and Docusign gained on raised guidance. Ulta Beauty climbed after beating estimates and raising its forecast, while UiPath fell on a soft revenue outlook."
+        },
+        {
+          "fig": "HCL Tech +4.37% · Axis Bank +2.52% · Bajaj Finance −2.80%",
+          "headline": "IT and Private Banks Lead Gains in Mumbai",
+          "body": "IT exporters gained on the weaker rupee and banks rose on hopes that faster loan repricing will support margins. Bajaj Finance and Bajaj Finserv were the biggest Nifty losers as higher rates threaten lenders' funding costs."
+        }
+      ]
+    },
+    {
+      "title": "Deals & Acquisitions",
+      "items": [
+        {
+          "fig": "€47 a share · ≈€3.65 bn equity value · ≈€3.92 bn including debt · 62% premium",
+          "headline": "Safran Moves on Greek Night-Vision Maker Theon",
+          "body": "The French aerospace group will buy a 70.1% stake from founder Christian Hadjiminas's holding companies and then offer the same price for the rest, aiming to delist the company. It plans an AI-enabled soldier helmet with Theon; completion is expected in the second half of 2027."
+        },
+        {
+          "fig": "£900 mn for 97% · portfolio valued ≈£1 bn",
+          "headline": "Norway's Wealth Fund Buys Three UK Shopping Centres",
+          "body": "Norges Bank Investment Management is buying the stake from SGS, with partner Pradera managing the malls. Completion is expected on 8 December."
+        },
+        {
+          "fig": "Terms not disclosed",
+          "headline": "Token Terminal Takes Over Artemis's Crypto Data Business",
+          "body": "Artemis's crypto data customers will move to Token Terminal's platform, while Artemis itself stays independent."
+        },
+        {
+          "fig": "Farmland Partners +11.9%",
+          "headline": "Farmland Partners Puts Itself Up for Review",
+          "body": "The US farmland owner said it will explore strategic alternatives, which could include a sale of the company."
+        }
+      ]
+    },
+    {
+      "title": "Hedge Funds",
+      "items": [
+        {
+          "fig": "XN +16.1% in Nov · +37% YTD",
+          "headline": "Anthropic's Listing Pays Off for XN, D1 and Coatue",
+          "body": "Funds that backed Anthropic before its IPO have booked big gains, Hedgeweek reported. Nasdaq said the stock will join the Nasdaq-100 on 21 December under fast-entry rules, and J.P. Morgan estimates index funds may need to buy about $12.7 billion of shares."
+        },
+        {
+          "fig": "",
+          "headline": "JPMorgan Warns Hedge Fund Leverage Is Amplifying Emerging-Market Swings",
+          "body": "The bank said hedge funds are playing a growing role in emerging markets, and their leveraged positions and fast trading are adding to volatility."
+        },
+        {
+          "fig": "",
+          "headline": "Citadel Securities Hires a Balyasny Macro Trader as Millennium Grows in Athens",
+          "body": "Citadel Securities hired James Armstrong, a former Balyasny macro trader, while Millennium is moving senior portfolio manager Mukhtar Garadaghi from Dubai to its expanded Athens office."
+        }
+      ]
+    },
+    {
+      "title": "Business",
+      "items": [
+        {
+          "fig": "₹123–130 a share · ₹1,494 cr issue · ≈$1 bn valuation · lot of 115",
+          "headline": "InCred Holdings Prices Its IPO, Opening 9 December",
+          "body": "The lender's offer closes on 11 December with anchor bids on 8 December and a tentative listing on 16 December. It combines a ₹750 crore fresh issue with a sale of shares by existing investors."
+        },
+        {
+          "fig": "Due date missed · filing within five-day extension",
+          "headline": "Nvidia Flags Control Weaknesses Tied to Its Internal Probe",
+          "body": "Nvidia said the board's independent investigation found that senior management had not set an appropriate tone at the top. It said its past financial statements were not misstated but future ones could be, and it plans to file within the extension period."
+        },
+        {
+          "fig": "$202 mn across 17 deals (28 Nov – 4 Dec) · up from $171 mn",
+          "headline": "Indian Startup Funding Edges Up for the Week",
+          "body": "Space-tech firm Astrobase Space Technologies led with $75 million from investors including Peak XV and ADIA, and agri-commerce platform FarMart raised a $35 million Series C, YourStory reported."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "Stock Market Today, December 4, 2026: Nvidia Delays Its Quarterly Report — StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"},
+    {"title": "Stocks making the biggest moves Friday — CNBC", "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"},
+    {"title": "Jobs report November 2026: Payrolls drop 6,000 — CNBC", "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"},
+    {"title": "US stocks plunge on Friday as AI sell-off wipes out the week's gains — N Globe News", "url": "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04"},
+    {"title": "Dow Jones drops 396 points to 50,760.79 — BBN Times", "url": "https://bbntimes.com/global-economy/dow-jones-drops-396-points-to-50-760-79-as-nvidia-and-microsoft-drag-the-blue-chips-but-outperforms-the-nasdaq"},
+    {"title": "Stock Market Close December 4, 2026 — Portfolio Terminal", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"},
+    {"title": "RBI MPC December 2026 highlights — Upstox", "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"},
+    {"title": "RBI MPC highlights: repo rate hiked 50 bps to 6% — Forbes India", "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352"},
+    {"title": "Closing Bell: Sensex, Nifty 50 snap 3-day losing streak — DSIJ", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"title": "Sensex rebounds 430 points after RBI rate hike — Free Press Journal", "url": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"},
+    {"title": "Rupee falls 3 paise to close at 93 — Daily Pioneer/PTI", "url": "https://dailypioneer.com/business/rupee-falls-3-paise-to-close-at-rs-93-against-us-dollar"},
+    {"title": "Oil prices fall Friday; WTI closes at $83.15, Brent at $91.63 — EnergyNow", "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"},
+    {"title": "Oil ends week lower amid market slump — Rigzone", "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"},
+    {"title": "Safran to buy night-vision maker Theon — Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/safran-buy-night-vision-maker-070528816.html"},
+    {"title": "Norway fund agrees to £900 million UK retail deal — WRE News", "url": "https://wrenews.com/norway-sovereign-wealth-fund-uk-shopping-centers-900-million/"},
+    {"title": "Token Terminal agrees to buy Artemis crypto data business — PiQ", "url": "https://piqmarkets.com/story/token-terminal-agrees-to-buy-artemis-crypto-data-business"},
+    {"title": "Hedgeweek news (Anthropic IPO gains, JPMorgan EM warning, Citadel Securities and Millennium moves)", "url": "https://hedgeweek.com/news"},
+    {"title": "Anthropic IPO lifts XN, D1 and Coatue — Hedgeweek", "url": "https://hedgeweek.com/news/anthropic-ipo-lifts-xn-d1-and-coatue-as-stock-heads-for-nasdaq-100"},
+    {"title": "QQQ in focus as Anthropic's Nasdaq-100 entry could trigger $12.7B in ETF buying — Benzinga", "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63885396/qqq-in-focus-as-anthropics-nasdaq-100-entry-could-trigger-12-7b-in-etf-buying"},
+    {"title": "InCred Holdings IPO opens Dec 9, price band fixed at ₹123 to ₹130 — Upstox", "url": "https://upstox.com/news/market-news/ipo/in-cred-holdings-ipo-opens-dec-9-price-band-fixed-at-123-to-130-per-share-check-lot-size-key-dates/article-204468/"},
+    {"title": "InCred fixes IPO price band at Rs 123-130 — Entrackr", "url": "https://entrackr.com/news/incred-fixes-ipo-price-band-at-rs-123-130-for-its-rs-1494-cr-ipo-12864887"},
+    {"title": "Weekly funding roundup Nov 28 – Dec 4 — YourStory", "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise"}
+  ]
+}
